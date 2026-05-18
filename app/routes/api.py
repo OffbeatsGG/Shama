@@ -9,10 +9,10 @@ router = APIRouter()
 
 
 # Index Route
-@router.get("*")
+@router.get("/{path:path}")
 async def index():
     return {"message": "Hello!"}
 
-@router.post("*")
+@router.post("/{path:path}")
 async def index():
     return {"message": "Hello!"}
