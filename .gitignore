@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+.venv/
+venv/
+
+# Configuration
+.env
+.env*
+
+# Poetry
+poetry.toml
+
+# IDE and Editor Files
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+*.pid
+*.seed
+*.pid.lock
+*.swp
+*.swo

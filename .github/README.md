@@ -1,0 +1,3 @@
+# Shama
+
+Maimai Private Server
